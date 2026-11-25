@@ -17,6 +17,10 @@ A three-column task board (to do, in progress, done) that keeps the whole board 
 
 There is no server and no database. Every change is written into the part of the link after `#`, which browsers do not send to the web server, and a backup copy is kept in this browser's local storage. Anyone you send the link to can read the board.
 
+## Dependencies per platform
+
+Use: any current browser on Linux, macOS or Windows, nothing to install.
+
 ## Licensing
 
 **Mine — GNU Affero General Public License v3.0 or later.** Everything in this
