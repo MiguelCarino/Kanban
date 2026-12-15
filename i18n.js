@@ -6,6 +6,7 @@
 
 const I18N = {
     es: {
+        'JavaScript licence information': 'Información de licencias de JavaScript',
         // Page-type homologation (short hero, export menu, privacy line)
         "Copy link": "Copiar enlace",
         "holds the board": "contiene el tablero",
@@ -71,6 +72,7 @@ const I18N = {
         'Close': 'Cerrar',
     },
     'pt-BR': {
+        'JavaScript licence information': 'Informações de licença do JavaScript',
         // Page-type homologation (short hero, export menu, privacy line)
         "Copy link": "Copiar link",
         "holds the board": "contém o quadro",
@@ -133,6 +135,7 @@ const I18N = {
         'Close': 'Fechar',
     },
     ja: {
+        'JavaScript licence information': 'JavaScriptのライセンス情報',
         // Page-type homologation (short hero, export menu, privacy line)
         "Copy link": "リンクをコピー",
         "holds the board": "ボード全体を含む",
@@ -195,6 +198,7 @@ const I18N = {
         'Close': '閉じる',
     },
     ru: {
+        'JavaScript licence information': 'Сведения о лицензиях JavaScript',
         // Page-type homologation (short hero, export menu, privacy line)
         "Copy link": "Копировать ссылку",
         "holds the board": "содержит доску",
