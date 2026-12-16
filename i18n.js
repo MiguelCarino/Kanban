@@ -6,7 +6,7 @@
 
 const I18N = {
     es: {
-        'JavaScript licence information': 'Información de licencias de JavaScript',
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: cada script que ejecuta esta página es software libre, listado con su licencia y su código fuente para GNU LibreJS.',
         // Page-type homologation (short hero, export menu, privacy line)
         "Copy link": "Copiar enlace",
         "holds the board": "contiene el tablero",
@@ -72,7 +72,7 @@ const I18N = {
         'Close': 'Cerrar',
     },
     'pt-BR': {
-        'JavaScript licence information': 'Informações de licença do JavaScript',
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: cada script que esta página executa é software livre, listado com sua licença e seu código-fonte para o GNU LibreJS.',
         // Page-type homologation (short hero, export menu, privacy line)
         "Copy link": "Copiar link",
         "holds the board": "contém o quadro",
@@ -135,7 +135,7 @@ const I18N = {
         'Close': 'Fechar',
     },
     ja: {
-        'JavaScript licence information': 'JavaScriptのライセンス情報',
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript：このページが実行するスクリプトはすべて自由ソフトウェアです。GNU LibreJS 向けに、それぞれのライセンスとソースを掲載しています。',
         // Page-type homologation (short hero, export menu, privacy line)
         "Copy link": "リンクをコピー",
         "holds the board": "ボード全体を含む",
@@ -198,7 +198,7 @@ const I18N = {
         'Close': '閉じる',
     },
     ru: {
-        'JavaScript licence information': 'Сведения о лицензиях JavaScript',
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: все скрипты этой страницы — свободные программы; их лицензии и исходный код перечислены для GNU LibreJS.',
         // Page-type homologation (short hero, export menu, privacy line)
         "Copy link": "Копировать ссылку",
         "holds the board": "содержит доску",
